@@ -1,0 +1,88 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated article (see preferred-citation)."
+type: software
+title: "Mouse Behavior Annotation Tool"
+abstract: "Local-first, containerised video annotation platform for quantifying nasal rubbing events in mice, with structured dataset export for downstream analysis."
+repository-code: "https://github.com/Jackmactaylor/mouse-behaviour-analysis-tools"
+license: MIT
+authors:
+  - family-names: Taylor
+    given-names: Jack M.
+    affiliation: "School of Computing, Queen's University, Kingston, ON, Canada"
+  - family-names: Kaufmann
+    given-names: Eva
+    email: eva.kaufmann@mcgill.ca
+    affiliation: "Department of Biomedical and Molecular Sciences, Queen's University, Kingston, ON, Canada; Meakins-Christie Laboratories, Research Institute of the McGill University Health Centre, Montreal, QC, Canada; Department of Medicine, McGill University, Montreal, QC, Canada; Faculty of Dental Medicine and Oral Health Sciences, McGill University, Montreal, QC, Canada"
+preferred-citation:
+  type: article
+  title: "Development and translational validation of a novel mouse model for cat allergic rhinitis"
+  journal: "Journal of Allergy and Clinical Immunology"
+  year: 2026
+  notes: "Lubnaa Hossenbaccus and Wil P. Taylor contributed equally. Corresponding authors: Eva Kaufmann (mouse model, eva.kaufmann@mcgill.ca) and Anne K. Ellis (clinical study, anne.ellis@kingstonhsc.ca)."
+  authors:
+    - family-names: Hossenbaccus
+      given-names: Lubnaa
+      affiliation: "Department of Medicine, Queen's University, Kingston, ON, Canada; Allergy Research Unit, Kingston Health Sciences Centre, Kingston, ON, Canada"
+    - family-names: Taylor
+      given-names: Wil P.
+      affiliation: "Department of Biomedical and Molecular Sciences, Queen's University, Kingston, ON, Canada"
+    - family-names: Teimouri Nezhad
+      given-names: Sara
+      affiliation: "Department of Biomedical and Molecular Sciences, Queen's University, Kingston, ON, Canada; Meakins-Christie Laboratories, Research Institute of the McGill University Health Centre, Montreal, QC, Canada"
+    - family-names: Taylor
+      given-names: Jack M.
+      affiliation: "School of Computing, Queen's University, Kingston, ON, Canada"
+    - family-names: Dunberry
+      given-names: Savannah
+      affiliation: "Meakins-Christie Laboratories, Research Institute of the McGill University Health Centre, Montreal, QC, Canada; Department of Medicine, McGill University, Montreal, QC, Canada"
+    - family-names: Haird
+      given-names: Cortney
+      affiliation: "Department of Medicine, Queen's University, Kingston, ON, Canada; Allergy Research Unit, Kingston Health Sciences Centre, Kingston, ON, Canada"
+    - family-names: Liaghat
+      given-names: Andisheh
+      affiliation: "Department of Biomedical and Molecular Sciences, Queen's University, Kingston, ON, Canada"
+    - family-names: Hopkins
+      given-names: Sarah E.
+      affiliation: "Department of Biomedical and Molecular Sciences, Queen's University, Kingston, ON, Canada"
+    - family-names: Jeyanathan
+      given-names: Vidthiya
+      affiliation: "Department of Biomedical and Molecular Sciences, Queen's University, Kingston, ON, Canada"
+    - family-names: Rudolf
+      given-names: Tyson
+      affiliation: "Department of Biomedical and Molecular Sciences, Queen's University, Kingston, ON, Canada"
+    - family-names: Paz
+      given-names: Adrian J.
+      affiliation: "Histopathology Platform, Centre for Translational Biology, Research Institute of the McGill University Health Centre, Montreal, QC, Canada"
+    - family-names: Botting
+      given-names: Hannah
+      affiliation: "Allergy Research Unit, Kingston Health Sciences Centre, Kingston, ON, Canada"
+    - family-names: Steacy
+      given-names: Lisa M.
+      affiliation: "Allergy Research Unit, Kingston Health Sciences Centre, Kingston, ON, Canada"
+    - family-names: Chouiali
+      given-names: Fazila
+      affiliation: "Histopathology Platform, Centre for Translational Biology, Research Institute of the McGill University Health Centre, Montreal, QC, Canada"
+    - family-names: Walker
+      given-names: Terry
+      affiliation: "Allergy Research Unit, Kingston Health Sciences Centre, Kingston, ON, Canada"
+    - family-names: Sanz
+      given-names: Joaquin
+      email: jsanz@bifi.es
+      affiliation: "Institute BIFI for Biocomputation and Physics of Complex Systems, University of Zaragoza, Zaragoza, Spain; Department of Theoretical Physics, University of Zaragoza, Zaragoza, Spain"
+    - family-names: Garvey
+      given-names: Sarah
+      affiliation: "Allergy Research Unit, Kingston Health Sciences Centre, Kingston, ON, Canada"
+    - family-names: Martin
+      given-names: James G.
+      affiliation: "Meakins-Christie Laboratories, Research Institute of the McGill University Health Centre, Montreal, QC, Canada; Department of Medicine, McGill University, Montreal, QC, Canada"
+    - family-names: Schinköthe
+      given-names: Jan
+      affiliation: "Institute of Veterinary Pathology, Faculty of Veterinary Medicine, Leipzig University, Leipzig, Germany"
+    - family-names: Ellis
+      given-names: Anne K.
+      email: anne.ellis@kingstonhsc.ca
+      affiliation: "Department of Medicine, Queen's University, Kingston, ON, Canada; Allergy Research Unit, Kingston Health Sciences Centre, Kingston, ON, Canada; Department of Biomedical and Molecular Sciences, Queen's University, Kingston, ON, Canada"
+    - family-names: Kaufmann
+      given-names: Eva
+      email: eva.kaufmann@mcgill.ca
+      affiliation: "Department of Biomedical and Molecular Sciences, Queen's University, Kingston, ON, Canada; Meakins-Christie Laboratories, Research Institute of the McGill University Health Centre, Montreal, QC, Canada; Department of Medicine, McGill University, Montreal, QC, Canada; Faculty of Dental Medicine and Oral Health Sciences, McGill University, Montreal, QC, Canada"
