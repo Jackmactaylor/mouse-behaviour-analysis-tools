@@ -3,7 +3,7 @@ message: "If you use this software, please cite the associated article (see pref
 type: software
 title: "Mouse Behavior Annotation Tool"
 abstract: "Local-first, containerised video annotation platform for quantifying nasal rubbing events in mice, with structured dataset export for downstream analysis."
-repository-code: "https://github.com/Jackmactaylor/mouse-behaviour-analysis-tools"
+repository-code: "https://github.com/JSanzR/mouse-behaviour-analysis-tools"
 license: MIT
 authors:
   - family-names: Taylor
